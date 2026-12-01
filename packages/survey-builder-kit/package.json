@@ -1,6 +1,6 @@
 {
   "name": "survey-builder-kit",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Embeddable survey Builder and Runner React components -- JSON in, JSON out.",
   "type": "module",
   "sideEffects": false,
